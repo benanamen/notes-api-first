@@ -1,0 +1,20 @@
+### GET API Root
+GET https://notes-api-first.test/
+Accept: application/json
+
+### GET All Notes
+GET https://notes-api-first.test/notes
+Accept: application/json
+
+### CREATE a new note
+POST https://notes-api-first.test/notes
+Content-Type: application/json
+
+{
+  "title": "My First Note",
+  "body": "This is a note created from the HTTP client."
+}
+
+### GET the note you just created (replace {id} with the actual ID from the response above)
+GET https://notes-api-first.test/notes/1
+Accept: application/json
